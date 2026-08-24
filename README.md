@@ -2,7 +2,7 @@
 
 ### Cloud Engineer | Network & Infrastructure Engineer
 
-Cloud Engineer with **4 years of hands-on experience in network and infrastructure engineering**, specializing in **AWS, Terraform, Docker, Kubernetes, automation, and DevSecOps**. Focused on building **reliable, secure, and automated infrastructure**.
+Cloud Engineer with **3 years of hands-on experience in network and sysadmin**, specializing in **AWS, Terraform, Docker, Kubernetes, automation, and DevSecOps**. Focused on building **reliable, secure, and automated infrastructure**.
 
 ---
 
@@ -32,7 +32,6 @@ I build and automate cloud infrastructure with a strong foundation in **networki
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square\&logo=python\&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-121011?style=flat-square\&logo=gnubash\&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)
 
 **Networking**
 
