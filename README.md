@@ -35,7 +35,7 @@ I build and automate cloud infrastructure with a strong foundation in **networki
 
 **Networking**
 
-`MikroTik` · `GPON` · `VLAN` · `Firewall` · `Routing`
+`MikroTik` · `NETWORKING` · `VLAN` · `Firewall` · `Routing`
 
 
 ## Let's Connect
