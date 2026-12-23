@@ -1,6 +1,6 @@
 # Hi, I'm Azwa Luwu 👋
 
-### Network & Full-Stack Engineer | MikroTik, Cloudflare & Cloud/DevOps
+### Full-Stack Engineer & Network Engineer | MikroTik, Cloudflare & Cloud/DevOps
 
 I founded **BaDi (Bantu Digital)**, a remote freelance team that delivered web apps to **61 SMB clients in 11 months** on a low-cost Cloudflare and Supabase stack. Today I work as a freelance **MikroTik NOC technician** and system administrator. I use AI-assisted programming with strict review, and I build Terraform, Kubernetes and Docker projects on the side to grow toward DevOps engineering.
 
